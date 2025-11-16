@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A855F7&center=true&vCenter=true&width=940&lines=Hey+there!+I'm+Alex+Contreras+%F0%9F%91%8B;Tech+Lead+%26+Full+Stack+Developer;Building+Scalable+Platforms+%F0%9F%9A%80;Passionate+About+Clean+Code+%26+Architecture" alt="Typing SVG" />
+# <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A855F7&center=true&vCenter=true&width=940&lines=Hey+there!+I'm+Alex+Contreras+%F0%9F%91%8B;Full+Stack+Engineer;Building+Healthcare+%26+Government+Solutions+%F0%9F%9A%80;Passionate+About+Clean+Code+%26+Impact" alt="Typing SVG" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alexcontreras91/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -18,15 +18,15 @@
 
 ```typescript
 const alex = {
-  role: "Senior Full Stack Developer & Tech Lead",
+  role: "Full Stack Engineer @ AnswersNow",
   currentlyWorkingOn: [
-    "Scalable microservices architecture",
-    "AI/ML integrations for modern platforms",
-    "DevOps automation & CI/CD pipelines"
+    "Building features for autism therapy telemedicine platform",
+    "Improving user experience for therapists and families",
+    "Bug fixes and platform optimization"
   ],
-  learning: ["System Design", "Cloud Architecture", "Web3 Technologies"],
+  learning: ["AWS (Lambda, API Gateway)", "React Query", "System Design"],
   collaboration: "Open to consulting & impactful projects",
-  funFact: "Built a civic-tech alert system featured in national news 🇸🇻"
+  interestingFact: "Built centrohistorico.gob.sv for El Salvador's government 🇸🇻"
 };
 ```
 
@@ -34,11 +34,11 @@ const alex = {
 
 ## 💼 About Me
 
-🔭 **Senior Full Stack Developer** with expertise in building scalable, high-impact platforms
-🌱 Constantly exploring **cloud architecture**, **DevOps best practices**, and **AI integrations**
-🎯 Focused on **clean code**, **system design**, and **exceptional user experiences**
-🌍 Passionate about **open source**, **remote work culture**, and **civic technology**
-⚡ Built platforms used by **thousands** and featured in **national media**
+🔭 **Full Stack Engineer @ AnswersNow**, helping BCBA's bring therapy to children with autism
+🌱 Currently learning **AWS cloud services** (Lambda, API Gateway), **React Query**, and **System Design**
+🎯 Focused on **clean code**, **scalable architecture**, and **exceptional user experiences**
+🌍 Passionate about **healthcare technology**, **government tech**, and **impactful platforms**
+⚡ Built platforms serving **thousands** including government websites and telemedicine solutions
 
 ---
 
@@ -125,6 +125,27 @@ const alex = {
 <tr>
 <td width="50%">
 
+### 🏥 AnswersNow - Autism Therapy Platform
+**Connecting BCBA's with families**
+- Stack: `React` `Node.js` `AWS` `TypeScript`
+- Mission: Helping bring therapy to children with autism
+- Impact: Improving accessibility to specialized care
+
+</td>
+<td width="50%">
+
+### 🏛️ Centro Histórico de San Salvador
+**[centrohistorico.gob.sv](https://centrohistorico.gob.sv)**
+- Stack: `WordPress` `Google Maps API` `PHP`
+- Client: El Salvador Government (Historical Center Authority)
+- Features: Interactive map of historic sites, tourism & investment info
+- Impact: Promoting cultural heritage and economic development
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
 ### 🔐 Crypto Wallet + Marketplace
 **Mobile-first platform redesign**
 - Stack: `React Native` `NestJS` `TypeScript`
@@ -139,26 +160,6 @@ const alex = {
 - Stack: `React` `Node.js` `REST APIs`
 - Features: Real-time metrics, reporting
 - Impact: Reduced production costs by 30%
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🛒 WooCommerce Platform
-**E-commerce for celebrity chef**
-- Stack: `WordPress` `WooCommerce` `PHP`
-- Co-founder: NFL player partnership
-- Impact: High-traffic sales platform
-
-</td>
-<td width="50%">
-
-### 🌐 Public Safety Heatmap
-**Civic-tech alert system**
-- Stack: `React` `Laravel` `Google Maps API`
-- Features: Real-time crime reporting
-- Impact: Featured in national media 🇸🇻
 
 </td>
 </tr>
